@@ -1,0 +1,304 @@
+nav {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  gap: 40px;
+}
+@media (max-width: 768px) {
+  nav {
+    width: 100%;
+    display: flex;
+    gap: 95px;
+    padding: 23px 16px;
+  }
+}
+nav .link {
+  align-items: center;
+  display: flex;
+  gap: 40px;
+}
+@media (max-width: 768px) {
+  nav .link a {
+    display: none;
+  }
+}
+nav .link a {
+  font-weight: 16px;
+  font-size: 400;
+  font-family: Satoshi;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+@media (max-width: 768px) {
+  nav input {
+    display: none;
+  }
+}
+nav input {
+  font-weight: 16px;
+  font-size: 400;
+  background: rgba(0, 0, 0, 0.1);
+  border-radius: 62px;
+  padding-top: 12px;
+  padding-right: 16px;
+  padding-bottom: 12px;
+  padding-left: 16px;
+  padding-right: 374px;
+}
+
+header {
+  padding: 26px 100px;
+}
+header .link {
+  align-items: center;
+  display: flex;
+  gap: 9px;
+}
+header .link a {
+  align-items: center;
+  display: flex;
+  gap: 9px;
+}
+@media (max-width: 768px) {
+  header .big {
+    flex-direction: column;
+  }
+}
+header .big .chzq {
+  width: 590px;
+  height: 0px;
+  border-width: 1px;
+}
+header .big {
+  display: flex;
+  gap: 40px;
+}
+header .big .imglar {
+  align-items: center;
+  display: flex;
+  gap: 20px;
+}
+@media (max-width: 768px) {
+  header .big .imglar {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 768px) {
+  header .big .imglar .UCHTA {
+    display: flex;
+    gap: 6px;
+  }
+}
+@media (max-width: 768px) {
+  header .big .texlar {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+}
+header .big .texlar .blok1 .narx {
+  align-items: center;
+  display: flex;
+  gap: 12px;
+}
+header .big .texlar .blok1 .narx h2 {
+  font-weight: 32px;
+  font-size: 42px;
+  font-style: bold;
+  color: rgb(0, 0, 0);
+}
+header .big .texlar .blok1 .narx h3 {
+  font-weight: 32px;
+  font-size: 42px;
+  font-style: bold;
+  color: rgba(0, 0, 0, 0.3);
+}
+header .big .texlar .blok1 .narx button {
+  border-radius: 62px;
+  padding: 6px 14px;
+}
+header .big .texlar .blok1 .narx h4 {
+  font-weight: 16px;
+  font-size: 16px;
+  color: rgb(255, 51, 51);
+}
+header .big .texlar .blok1 p {
+  font-weight: 16px;
+  font-size: 16px;
+  color: rgba(0, 0, 0, 0.6);
+}
+header .big .texlar .blok1 .butn {
+  align-items: center;
+  display: flex;
+  gap: 12px;
+}
+header .big .texlar .blok1 .butn .b {
+  padding: 12px 24px;
+  border-radius: 62px;
+  border: none;
+}
+header .big .texlar .blok1 .butn .b:active {
+  background: rgb(0, 0, 0);
+  color: white;
+}
+header .big .texlar .bt {
+  align-items: center;
+  display: flex;
+  gap: 30px;
+}
+header .big .texlar .bt .b1 {
+  border-radius: 62px;
+  background-color: rgb(240, 240, 240);
+  padding: 14px 14px;
+  border: none;
+}
+header .big .texlar .bt .b1:active {
+  background: rgb(0, 0, 0);
+  color: white;
+}
+header .big .texlar .bt .b2 {
+  padding: 15px 150px;
+  border-radius: 62px;
+  border: none;
+}
+header .big .texlar .bt .b2:active {
+  background: rgb(0, 0, 0);
+  color: white;
+}
+
+.line {
+  padding: 26px 100px;
+  justify-content: space-between;
+  align-items: center;
+  display: flex;
+}
+.line p {
+  font-weight: 14px;
+  font-size: 14px;
+  color: rgba(0, 0, 0, 0.6);
+}
+.line p:hover {
+  color: rgb(0, 0, 0);
+  border: 2px solid rgb(0, 0, 0);
+  width: 414px;
+  height: 0px;
+  top: 864px;
+  left: 513px;
+  text-align: center;
+  border-width: 2px;
+}
+
+section {
+  padding: 26px 100px;
+}
+section .aii {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+}
+@media (max-width: 768px) {
+  section .aii {
+    gap: 58px;
+  }
+}
+section .aii .p {
+  gap: 8px;
+  align-items: center;
+  display: flex;
+}
+section .aii .p h1 {
+  font-weight: 24px;
+  font-size: 24px;
+  color: rgb(0, 0, 0);
+}
+section .aii .p p {
+  font-weight: 16px;
+  font-size: 16px;
+  color: rgba(0, 0, 0, 0.6);
+}
+section .aii .btnlar {
+  align-items: center;
+  display: flex;
+  gap: 10px;
+}
+section .aii .btnlar .b1 {
+  border: none;
+  padding: 12px 12px;
+  border-radius: 62px;
+}
+section .aii .btnlar .b1:active {
+  background: rgb(0, 0, 0);
+  color: white;
+}
+section .aii .btnlar .b2 {
+  border: none;
+  padding: 13px 20px;
+  border-radius: 62px;
+}
+section .aii .btnlar .b2:active {
+  background: rgb(0, 0, 0);
+  color: white;
+}
+section .olti {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+}
+@media (max-width: 768px) {
+  section .olti {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 768px) {
+  section .olti .yakka {
+    width: 358px;
+    height: 224px;
+  }
+}
+section .olti .yakka {
+  width: 600px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 20px;
+  padding: 28px 32px;
+}
+section .olti .yakka .ichi h1 {
+  font-weight: 20px;
+  font-size: 20px;
+  color: rgb(0, 0, 0);
+}
+section .olti .yakka .ichi p {
+  font-weight: 16px;
+  font-size: 16px;
+  color: rgba(0, 0, 0, 0.6);
+}
+section .bt2 {
+  text-align: center;
+  justify-content: center;
+}
+section .bt2 button {
+  padding: 15px 45px;
+  border-radius: 62px;
+  border: none;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+a {
+  text-decoration: none;
+  color: rgb(0, 0, 0);
+  font-weight: 16px;
+  font-size: 400;
+}
+
+.chzq {
+  width: 1500px;
+  height: 0px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-width: 1px;
+}
+
+/*# sourceMappingURL=index.css.map */

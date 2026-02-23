@@ -1,0 +1,143 @@
+@import "media";
+section{
+     padding: 26px 100px;
+    .aii{
+@include flex;
+justify-content: space-between;
+@include mobile {
+        gap:58px ;
+  
+  }
+    .p{
+        gap: 8px;
+        @include flex;
+        h1{
+             @include fonts(24px, 24px);
+             color: rgba(0, 0, 0, 1);
+        }
+        p{
+            @include fonts(16px, 16px);
+            color: rgba(0, 0, 0, 0.6);
+        }
+    }
+    .btnlar{
+        @include flex;
+        gap:10px ;
+
+        .b1{border: none;
+            padding: 12px 12px;
+            border-radius: 62px;
+             &:active{
+                            background:rgba(0, 0, 0, 1) ;
+                            color: white;
+                        }
+        }
+        .b2{border: none;
+             padding: 13px 20px;
+            border-radius: 62px;
+             &:active{
+                            background:rgba(0, 0, 0, 1) ;
+                            color: white;
+                        }
+        }
+
+    }
+    }
+    .olti{
+       
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        gap: 20px;
+        @include mobile {
+             width: 100%;
+        display: grid;
+        grid-template-columns: (1fr );
+        
+   
+  }
+        .yakka{
+            @include mobile {
+                width: 358px;
+                height: 224px;
+            }
+           width: 600px;
+border: 1px solid rgba(0, 0, 0, 0.1);
+border-radius: 20px;
+            padding: 28px 32px;
+            .ichi{
+                h1{
+                     @include fonts(20px, 20px);
+                     color: rgba(0, 0, 0, 1);
+                }
+                p{
+                     @include fonts(16px, 16px);
+                     color: rgba(0, 0, 0, 0.6);
+                }
+            }
+        }
+    }
+    .bt2{
+  text-align: center;
+        justify-content: center;
+    
+    button{
+      
+        padding: 15px 45px;
+        border-radius: 62px;
+        border: none;
+        border: 1px solid rgba(0, 0, 0, 0.1);
+       
+    }}
+    .sectionwan {
+  margin: 80px 50px;
+  .section {
+    display: flex;
+  }
+  .box {
+    width: 1240px;
+    height: 180px;
+    top: 864px;
+    left: 100px;
+    justify-content: space-between;
+    opacity: 1;
+    border-radius: 20px;
+    padding-top: 36px;
+    padding-right: 64px;
+    padding-bottom: 36px;
+    padding-left: 64px;
+
+    display: flex;
+    background: #000000;
+    h1 {
+      font-weight: 700;
+      font-style: Bold;
+      font-size: 40px;
+      line-height: 45px;
+      letter-spacing: 0%;
+      color: white;
+    }
+  }
+  input {
+    width: 349px;
+    height: 48px;
+    gap: 12px;
+    opacity: 1;
+    border-radius: 62px;
+    padding-top: 12px;
+    padding-right: 16px;
+    padding-bottom: 12px;
+    padding-left: 16px;
+  }
+  button {
+    width: 349px;
+    height: 46px;
+    gap: 12px;
+    opacity: 1;
+    border-radius: 62px;
+    padding-top: 12px;
+    padding-right: 16px;
+    padding-bottom: 12px;
+    padding-left: 16px;
+  }
+}
+}

@@ -1,0 +1,50 @@
+@import "media";
+nav{
+    justify-content: center;
+  @include flex ;
+  gap: 40px;
+    @include mobile {
+        width: 100%;
+        display: flex;
+        gap: 95px;
+        padding:23px 16px ;
+  }
+
+   .link{
+   
+    @include flex;
+    gap: 40px;
+    a{
+         @include mobile {
+   display: none;
+  }
+        @include fonts(16px, 400);
+       font-family: Satoshi;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+
+line-height: 100%;
+letter-spacing: 0%;
+
+    }
+   }
+   input{
+       @include mobile {
+   display: none
+  }
+      @include fonts(16px, 400);
+     background: rgba(0, 0, 0, 0.1);
+
+
+border-radius: 62px;
+
+
+padding-top: 12px;
+padding-right: 16px;
+padding-bottom: 12px;
+padding-left: 16px;
+padding-right: 374px;
+
+   }
+}

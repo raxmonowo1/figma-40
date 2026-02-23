@@ -1,0 +1,16 @@
+@mixin flex{
+    align-items:center ;
+    display: flex;
+   
+    
+}
+@mixin fonts($size,$weight){
+font-weight: $size;
+font-size: $weight;
+
+}
+@mixin mobile {
+  @media (max-width: 768px) {
+    @content;
+  }
+}

@@ -1,0 +1,17 @@
+@import "nav";
+@import "headir";
+@import "section";
+@import "media";
+a{
+    text-decoration: none;
+    color:rgba(0, 0, 0, 1) ;
+    @include fonts(16px, 400);
+}
+.chzq{
+    width: 1500.0000000000048px;
+height: 0px;
+border: 1px solid rgba(0, 0, 0, 0.1);
+border-width: 1px;
+
+
+}
